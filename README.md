@@ -4,7 +4,7 @@ An independent, source-linked reading companion to Jason Cohen's company-buildin
 
 **Website:** https://kevindrafts.github.io/asmartbear-wiki/
 
-241 reviewed notes: 227 articles and mailbags plus fourteen podcast conversations, with 43 topics, 10 decision guides, and five reading paths. Every included source was read in full; originals remain linked, not republished. The collection, checked November 15, 2026, includes 14 mailbags and two essays discovered beyond the sitemap. The [essay update log](reports/recent-update.md) records the October 17 additions and October 25 refreshes to delegation and target-market notes. The [podcast update](reports/podcast-update.md) covers all fourteen listed episodes, including E14 with Ben Orenstein and Hatchbox, added November 15. See [coverage](reports/coverage.md), [build status](reports/build-status.md), and [completion](reports/completion.md).
+242 reviewed notes: 227 articles and mailbags plus fifteen podcast conversations, with 43 topics, 10 decision guides, and five reading paths. Every included source was read in full; originals remain linked, not republished. The collection, checked November 22, 2026, includes 14 mailbags and two essays discovered beyond the sitemap. The [essay update log](reports/recent-update.md) records the October 17 additions and October 25 refreshes to delegation and target-market notes. The [podcast update](reports/podcast-update.md) covers all fifteen listed episodes, including E15 with Sam Horn and AttractWell, added November 22. See [coverage](reports/coverage.md), [build status](reports/build-status.md), and [completion](reports/completion.md).
 
 ## Build and check
 

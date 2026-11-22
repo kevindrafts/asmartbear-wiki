@@ -16,6 +16,8 @@ The [Post Bridge conversation](../../processed/smart-bear-live-e12.md) preserves
 
 [Hatchbox](../../processed/smart-bear-live-e14.md) tests whether an established educator can rebuild the path from useful content to product adoption. Orenstein suggests experiments with formats that reflect current development work, while also questioning why an agent would choose the service. **Editorial connection:** Test what the audience now needs and how discovery becomes product use; an existing reputation does not establish that the old channel still works. The conversation leaves both the content strategy and agent-led discovery unresolved. [E14 format experiments](https://smartbearlive.transistor.fm/14/transcript#t=37m47s); [Education-to-product model](https://smartbearlive.transistor.fm/14/transcript#t=49m50s); [Agent selection question](https://smartbearlive.transistor.fm/14/transcript#t=56m35s).
 
+In [AttractWell](../../processed/smart-bear-live-e15.md), Cohen warns that customers arriving through current ads are a selected sample, not a census of the market. He proposes investigating where established practitioners gather while retaining useful advertising. **Editorial connection:** Compare improving conversion within an existing audience with reaching a different audience, and give each proposed route a relevant landing page. The discussion identifies experiments, not a proven new channel. [E15 selection bias](https://smartbearlive.transistor.fm/15/transcript#t=11m28s); [Beyond existing ads](https://smartbearlive.transistor.fm/15/transcript#t=12m4s); [Specific landing pages](https://smartbearlive.transistor.fm/15/transcript#t=1h0m12s).
+
 ## Source notes
 
 - [If you build it, they won’t come, unless…](../../processed/startup-marketing-ideas.md)

@@ -20,6 +20,8 @@ For the author's guided process, use the [official customer-profile workshop](ht
 
 **Editorial exercise:** Use [Nusii](../../processed/smart-bear-live-e13.md) to distinguish a customer who succeeds once from one whose recurring work sustains product use. For the proposed niche, name a capability that matters especially to its workflow. A new industry label alone does not establish specialization, and the suggested staff and proposal counts are working estimates. [E13 recurring work](https://smartbearlive.transistor.fm/13/transcript#t=3m53s); [Product commitment](https://smartbearlive.transistor.fm/13/transcript#t=34m44s); [Approximate segment](https://smartbearlive.transistor.fm/13/transcript#t=44m31s).
 
+**Editorial exercise:** Use [AttractWell](../../processed/smart-bear-live-e15.md) to distinguish a new audience label from readiness to get value. Identify what customers must already possess, such as relevant expertise or demand from an engaged community, and what the product can actually supply. Then check whether your existing acquisition channel excludes the people you hope to understand. Treat the episode's audience sizes as examples, not cutoffs. [E15 readiness](https://smartbearlive.transistor.fm/15/transcript#t=22m3s); [Product fit](https://smartbearlive.transistor.fm/15/transcript#t=25m31s); [Sampling limits](https://smartbearlive.transistor.fm/15/transcript#t=11m28s).
+
 ## Source notes
 
 - [Your target market isn’t demographic](../../processed/target-market.md)

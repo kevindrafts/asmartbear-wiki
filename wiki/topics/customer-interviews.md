@@ -10,6 +10,8 @@ The [PainPointy interview preparation](../../processed/smart-bear-live-e08.md) s
 
 In [Mindstamp](../../processed/smart-bear-live-e10.md), frequent support conversations leave important buying questions unanswered. Jessica Malnik proposes individual interviews with current and former customers before choosing adjacent markets and events. Cohen adds prospective customers and a test of whether content creation is actually blocking adoption. **Editorial connection:** Investigate a promising explanation before designing a service around it; an existing customer's lack of interest may also require testing a different audience. [E10 research sequence](https://smartbearlive.transistor.fm/10/transcript#t=1h0m25s); [Hypothesis and audience](https://smartbearlive.transistor.fm/10/transcript#t=1h2m27s).
 
+[AttractWell](../../processed/smart-bear-live-e15.md) turns an advertising clue into a discovery question. Kilwein reports strong click-through for a support message; Horn suggests anxiety about using technology, and Cohen asks what prompted the software search and what buyers fear. **Editorial connection:** Investigate the event and hesitation behind the observed behavior before treating a plausible explanation as established. Click-through alone does not demonstrate conversion or identify its cause. [E15 ad signal](https://smartbearlive.transistor.fm/15/transcript#t=2m10s); [Horn's hypothesis](https://smartbearlive.transistor.fm/15/transcript#t=3m15s); [Research questions](https://smartbearlive.transistor.fm/15/transcript#t=9m40s).
+
 ## Source notes
 
 - [The Iterative-Hypothesis customer development method](../../processed/customer-development.md)

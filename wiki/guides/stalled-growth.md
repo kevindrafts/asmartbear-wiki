@@ -26,6 +26,8 @@
 
 **Editorial exercise:** In [Hatchbox](../../processed/smart-bear-live-e14.md), separate an outdated acquisition approach from a service promise that earns too little to support its workload. Compare changes that fit the founder's strengths and the team's capacity; improving content alone does not settle the support economics. Preserve the open question of how AI changes the product's value instead of assuming either inevitable replacement or permanent protection. [E14 strategy capacity](https://smartbearlive.transistor.fm/14/transcript#t=32m42s); [Substitution disagreement](https://smartbearlive.transistor.fm/14/transcript#t=43m36s); [Service economics](https://smartbearlive.transistor.fm/14/transcript#t=1h5m13s).
 
+**Editorial exercise:** In [AttractWell](../../processed/smart-bear-live-e15.md), separate improving the message for existing visitors from reaching a different group. For each candidate group, connect its hesitation to credible customer evidence and the capabilities that make the outcome possible. Keep features prominent when informed buyers need to compare alternatives; a change to outcome-led copy is not a universal cure for a plateau. [E15 channel expansion](https://smartbearlive.transistor.fm/15/transcript#t=12m4s); [Buyer's knowledge](https://smartbearlive.transistor.fm/15/transcript#t=50m35s); [Unproven experiments](https://smartbearlive.transistor.fm/15/transcript#t=1h2m39s).
+
 ## Source notes
 
 - [Who’s lying?](../../processed/whos-lying.md)

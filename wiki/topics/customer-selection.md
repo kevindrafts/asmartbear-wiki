@@ -16,6 +16,8 @@ In [Post Bridge](../../processed/smart-bear-live-e12.md), Friks moves from an ab
 
 [Nusii](../../processed/smart-bear-live-e13.md) separates a customer's success from continuing demand for the tool: a freelancer who wins a project may stop needing proposal software. Cohen and Ruben Gamez explore agencies with a recurring proposal workload instead. **Editorial connection:** Define the repeated job and buying circumstances before turning company size or volume estimates into filters; the episode's numerical boundaries remain approximate. [E13 recurring need](https://smartbearlive.transistor.fm/13/transcript#t=3m53s); [Working segment](https://smartbearlive.transistor.fm/13/transcript#t=44m31s).
 
+[AttractWell](../../processed/smart-bear-live-e15.md) tests whether an adjacent audience is ready to benefit. Horn suggests people publishing expertise who might not call themselves coaches; Cohen cautions that a publishing platform cannot compensate for insufficient demand from their own audience. Kilwein describes a fit with smaller, engaged communities and experienced professionals becoming independent. **Editorial connection:** Separate category membership from the conditions required for customer success. The example follower counts are hypothetical, not validated qualification thresholds. [E15 audience idea](https://smartbearlive.transistor.fm/15/transcript#t=17m8s); [Readiness](https://smartbearlive.transistor.fm/15/transcript#t=22m3s); [Fit](https://smartbearlive.transistor.fm/15/transcript#t=25m31s).
+
 ## Source notes
 
 - [Selling to Carol: Why targeting an ICP brings 10x more customers than you expected](../../processed/icp-ideal-customer-persona.md)

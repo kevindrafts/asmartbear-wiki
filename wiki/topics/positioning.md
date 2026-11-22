@@ -10,6 +10,8 @@ The [NaiL discussion](../../processed/smart-bear-live-e07.md) questions whether 
 
 The [Nusii conversation](../../processed/smart-bear-live-e13.md) tests both the promise and the comparison behind it. Gamez distinguishes several meanings of simplicity and notes that proposal software can feel easy relative to manual work even when competitors make the same claim. Cohen then challenges industry labels unsupported by capabilities specific to that buyer. **Editorial connection:** Explain what becomes easier for this customer, compared with what they do now, and show the product behavior behind the claim. [E13 alternatives](https://smartbearlive.transistor.fm/13/transcript#t=17m30s); [Meanings of simple](https://smartbearlive.transistor.fm/13/transcript#t=26m21s); [Niche product versus label](https://smartbearlive.transistor.fm/13/transcript#t=34m44s).
 
+In [AttractWell](../../processed/smart-bear-live-e15.md), Sam Horn proposes showing the customer's desired change and an authentic example of someone who achieved it. Cohen qualifies the advice: buyers already comparing a familiar category may need differentiating features, while unfamiliar buyers first need to understand the outcome. **Editorial connection:** Match the message to the buyer's starting knowledge, then explain how the product delivers the promise. Combining outcome and mechanism can serve both needs; the episode does not establish a winning layout. [E15 buyer knowledge](https://smartbearlive.transistor.fm/15/transcript#t=50m35s); [Real customer evidence](https://smartbearlive.transistor.fm/15/transcript#t=54m19s); [Combining both](https://smartbearlive.transistor.fm/15/transcript#t=56m5s).
+
 ## Source notes
 
 - [Your target market isn’t demographic](../../processed/target-market.md)
