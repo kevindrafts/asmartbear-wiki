@@ -18,6 +18,8 @@ The [Userlist conversation](../../processed/smart-bear-live-e11.md) includes dis
 
 [Hatchbox](../../processed/smart-bear-live-e14.md) exposes a mismatch between low fees and responsibility for urgent infrastructure problems. Cohen proposes changing the price, the support commitment, or both, so the service can fund its delivery. **Editorial connection:** A pricing test should specify the responsibility being sold and the customer who values it. The episode's sample amounts and response times are illustrative, and it reports no outcome from changing them. [E14 operating economics](https://smartbearlive.transistor.fm/14/transcript#t=50m36s); [Service segmentation](https://smartbearlive.transistor.fm/14/transcript#t=1h5m13s).
 
+[ZenMaid](../../processed/smart-bear-live-e16.md) preserves a deliberate alternative to raising prices: Ghose wants accessible pricing, and Cohen says strong value at a lower price can be coherent if the whole business supports that position. Premium pricing is another valid choice, not an automatic conclusion from reported competitor prices or a previous successful increase. **Editorial connection:** Distinguish an intentional concession of potential revenue from uncertainty about what customers will pay. Then align the offer, service, and message with the choice. [E16 pricing uncertainty](https://smartbearlive.transistor.fm/16/transcript#t=1h2m32s); [Accessible value](https://smartbearlive.transistor.fm/16/transcript#t=1h6m8s); [Alternatives](https://smartbearlive.transistor.fm/16/transcript#t=1h8m40s).
+
 ## Source notes
 
 - [Pricing determines your business model](../../processed/pricing-determines-your-business-model.md)

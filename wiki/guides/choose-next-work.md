@@ -10,6 +10,10 @@
 
 **Leave with:** A small set of outcomes, owners, realistic capacity, observable progress, and explicit exclusions. If no major idea is sufficiently valuable, improve the options rather than spending months on the best of a weak set. Do not equate a high task-completion count with strategic progress.
 
+## Worked conversation
+
+**Editorial exercise:** Use [ZenMaid](../../processed/smart-bear-live-e16.md) to separate maintaining the current business, improving it, and exploring a different business. Reserve capacity for dependable operations before funding uncertainty. Then distinguish committed work, possible work, and explicit exclusions; a competitor-loss investigation can have a clear purpose while its eventual implementation remains unknown. Compare Abbott's timing dimension with Cohen's language for strategic options. [E16 work categories](https://smartbearlive.transistor.fm/16/transcript#t=49m33s); [Exploration before a plan](https://smartbearlive.transistor.fm/16/transcript#t=54m18s); [Timing](https://smartbearlive.transistor.fm/16/transcript#t=55m27s); [Options and exclusions](https://smartbearlive.transistor.fm/16/transcript#t=58m54s).
+
 ## Source notes
 
 - [Quarterly strategic planning using the fairytale structure](../../processed/strategic-planning.md)

@@ -1,6 +1,6 @@
 # Coverage and source boundary
 
-Discovery checked: 2026-11-22. Original capture: 2026-09-30, with one addition and two source refreshes on October 17; see [recent update](recent-update.md). The November 22 homepage, RSS, and sitemap check found no new articles or changed source timestamps. Article bodies were not fetched again in this batch, so unannounced body-only revisions are outside this check. The October 25 batch reread two revised articles in full. This is a complete reading companion to the discovered longform corpus, not a career-wide archive.
+Discovery checked: 2026-11-29. Original capture: 2026-09-30, with one addition and two source refreshes on October 17; see [recent update](recent-update.md). The November 29 homepage, RSS, and sitemap check found no new articles or changed source timestamps. Article bodies were not fetched again in this batch, so unannounced body-only revisions are outside this check. The October 25 batch reread two revised articles in full. This is a complete reading companion to the discovered longform corpus, not a career-wide archive.
 
 **227 included sources; 227 read in full; 227 reviewed notes.** 344,815 extracted source words were read externally. No included fetch failures or pending reviews.
 
@@ -89,13 +89,13 @@ Every discovered in-scope-domain URL has an included or exclusion record. Extern
 
 ## Podcast coverage
 
-The official Smart Bear Live episode list and transcript links were checked November 22, 2026: fifteen transcripts were located. 15 episodes were read in full and reviewed, totaling 341,039 extracted words including speaker labels and timestamps. The November 22 check adds E15; the fourteen earlier transcript bodies match their reviewed hashes. All fifteen listed transcripts have complete reviews. This is coverage of the discovered 2026 show, not a claim to every historical podcast appearance. See [the podcast index](../wiki/podcasts.md) and [update report](podcast-update.md).
+The official Smart Bear Live episode list and transcript links were checked November 29, 2026: sixteen transcripts were located. 16 episodes were read in full and reviewed, totaling 360,435 extracted words including speaker labels and timestamps. The November 29 check adds E16; the fifteen earlier transcript bodies match their reviewed hashes. All sixteen listed transcripts have complete reviews. This is coverage of the discovered 2026 show, not a claim to every historical podcast appearance. See [the podcast index](../wiki/podcasts.md) and [update report](podcast-update.md).
 
 The podcast catalog and external review ledger are separate from blog discovery. Transcript wording, timestamps, and speaker labels have not been checked against audio. Notes preserve guest attribution, conditional advice, and known transcript inconsistencies. E01 and E04 have text timestamps beyond the listed audio durations; E04 has no clickable time anchors.
 
 ## Editorial coverage
 
-242 concise source-linked notes (227 articles and mailbags, 15 podcast episodes), 43 topic pages, 10 practical decision guides, and five stage-based reading paths. The [source catalog](../processed/index.md) reaches every note. Every note connects to at least one substantive topic, and synthesis pages cite multiple primary sources.
+243 concise source-linked notes (227 articles and mailbags, 16 podcast episodes), 43 topic pages, 10 practical decision guides, and five stage-based reading paths. The [source catalog](../processed/index.md) reaches every note. Every note connects to at least one substantive topic, and synthesis pages cite multiple primary sources.
 
 All included article bodies, footnotes, extracted table cells, image alt text, and captions were read. Diagram meaning is described in original prose where relevant; diagrams themselves are not copied. This is not a claim that every decorative image was visually inspected. Explicit source discrepancies and technical qualifications are retained in the relevant notes (including color wheels, A/B statistics, forecasting, and revenue models).
 

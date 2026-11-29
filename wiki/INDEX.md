@@ -2,15 +2,15 @@
 
 An unofficial reading companion to **Jason Cohen’s A Smart Bear**: concise original notes, connected ideas, and practical questions. Read the linked originals for the full argument, examples, and diagrams. This project is independent and is not endorsed by Cohen.
 
-**242 sources read and reviewed · 43 topics · 10 decision guides · 5 reading paths**
+**243 sources read and reviewed · 43 topics · 10 decision guides · 5 reading paths**
 
-227 articles and mailbags, plus fifteen Smart Bear Live conversations.
+227 articles and mailbags, plus sixteen Smart Bear Live conversations.
 
-Latest discovery check: November 22, 2026. [Podcast update](reports/podcast-update.md): E15 examines AttractWell’s customer readiness, audience discovery, and positioning. Blog discovery found no new articles or changed source timestamps; the [article update log](reports/recent-update.md) records prior refreshes.
+Latest discovery check: November 29, 2026. [Podcast update](reports/podcast-update.md): E16 examines ZenMaid’s competitive losses, pricing choices, and growth priorities. Blog discovery found no new articles or changed source timestamps; the [article update log](reports/recent-update.md) records prior refreshes.
 
 New: [“You didn’t do it right”](processed/you-didnt-do-it-right.md) — testing whether a management framework fits your team.
 
-Also new: [Smart Bear Live](wiki/podcasts.md) — all fifteen listed episodes, covering interviews, customer focus, growth, strategy, sales, and founder purpose, with links into the official transcripts.
+Also new: [Smart Bear Live](wiki/podcasts.md) — all sixteen listed episodes, covering interviews, customer focus, growth, strategy, sales, and founder purpose, with links into the official transcripts.
 
 ## Start with a decision
 

@@ -1,6 +1,6 @@
 # Smart Bear Live: conversations in practice
 
-All fifteen conversations listed by the official show on November 22, 2026, read in full and distilled into original notes. These show ideas being questioned and revised with founders; they are not follow-up evidence that the proposed changes worked. The [official show](https://smartbearlive.transistor.fm/) provides the audio and complete transcripts.
+All sixteen conversations listed by the official show on November 29, 2026, read in full and distilled into original notes. These show ideas being questioned and revised with founders; they are not follow-up evidence that the proposed changes worked. The [official show](https://smartbearlive.transistor.fm/) provides the audio and complete transcripts.
 
 | Start with | Conversation | Primary source |
 |---|---|---|
@@ -19,6 +19,7 @@ All fifteen conversations listed by the official show on November 22, 2026, read
 | Making a niche promise credible while increasing qualified demand | [E13: Nusii, with Ruben Gamez and Michael Koper](../processed/smart-bear-live-e13.md) · November 8 | [Transcript](https://smartbearlive.transistor.fm/13/transcript) |
 | Aligning price, support expectations, and the founder’s preferred work | [E14: Hatchbox, with Ben Orenstein and Chris Oliver](../processed/smart-bear-live-e14.md) · November 15 | [Transcript](https://smartbearlive.transistor.fm/14/transcript) |
 | Testing customer readiness and matching the message to the buyer | [E15: AttractWell, with Sam Horn and Greg Kilwein](../processed/smart-bear-live-e15.md) · November 22 | [Transcript](https://smartbearlive.transistor.fm/15/transcript) |
+| Investigating competitive losses while preserving a coherent business | [E16: ZenMaid, with Mark Abbott and Amar Ghose](../processed/smart-bear-live-e16.md) · November 29 | [Transcript](https://smartbearlive.transistor.fm/16/transcript) |
 
 Jason Cohen hosts every conversation. Publication dates above are the official episode-page dates, all in 2026.
 
@@ -44,8 +45,10 @@ E14 connects [Hatchbox](../processed/smart-bear-live-e14.md) to [pricing](topics
 
 E15 connects [AttractWell](../processed/smart-bear-live-e15.md) to [positioning](topics/positioning.md) and [customer selection](topics/customer-selection.md). **Editorial reading suggestion:** Pair it with E10's implementation-readiness questions. Both distinguish an appealing prospect from one able to benefit, while E15 also asks what that prospect already understands about the product category. Neither establishes that the proposed audience change will work. [E15 readiness](https://smartbearlive.transistor.fm/15/transcript#t=22m3s); [E10 readiness](https://smartbearlive.transistor.fm/10/transcript#t=26m22s); [E15 message](https://smartbearlive.transistor.fm/15/transcript#t=50m35s).
 
+E16 connects [ZenMaid](../processed/smart-bear-live-e16.md) to [competition](topics/competition.md), [strategy](topics/strategy.md), and [pricing](topics/pricing.md). **Editorial reading suggestion:** Compare its deliberate lower-price position with E14's support-economics problem. A low price can express a coherent choice or leave work unfunded; the circumstances matter. E16 also shows the hosts correcting a competitor-centered interpretation of their advice. [E16 pricing choice](https://smartbearlive.transistor.fm/16/transcript#t=1h8m40s); [E14 service commitments](https://smartbearlive.transistor.fm/14/transcript#t=1h5m13s); [E16 correction](https://smartbearlive.transistor.fm/16/transcript#t=42m53s).
+
 ## Reading limits
 
 These are multi-speaker conversations. Notes attribute guests' contributions separately and retain consequential disagreements. The official transcripts have not been checked against the audio; E05 in particular has inconsistent timestamp ordering and some speaker labels. Business figures are participant reports, and suggested tactics or prices are not demonstrated outcomes. Follow the source when exact wording matters.
 
-All fifteen official transcripts located on November 22, 2026 have now been fully read and reviewed. E01 and E04 include printed times beyond the episode pages’ listed audio durations; E04 has no clickable time anchors, so its citations give text timestamps alongside full-transcript links. These are transcript references, not verified audio seek points. See the [update report](../reports/podcast-update.md) and [source catalog](../processed/index.md).
+All sixteen official transcripts located on November 29, 2026 have now been fully read and reviewed. E01 and E04 include printed times beyond the episode pages’ listed audio durations; E04 has no clickable time anchors, so its citations give text timestamps alongside full-transcript links. These are transcript references, not verified audio seek points. See the [update report](../reports/podcast-update.md) and [source catalog](../processed/index.md).

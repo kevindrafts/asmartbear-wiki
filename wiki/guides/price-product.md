@@ -16,6 +16,8 @@
 
 **Editorial exercise:** Use [Hatchbox](../../processed/smart-bear-live-e14.md) to list the service customers expect, the labor needed to deliver it, and the revenue available to fund that labor. Compare a higher-priced commitment with a more limited service, then test an offer with the relevant customer group. The episode's amounts are examples, and response times should not be mistaken for guaranteed resolution times. [E14 economics](https://smartbearlive.transistor.fm/14/transcript#t=50m36s); [Proposed service tiers](https://smartbearlive.transistor.fm/14/transcript#t=1h5m13s).
 
+**Editorial exercise:** In [ZenMaid](../../processed/smart-bear-live-e16.md), distinguish deliberately accessible value from reluctance to charge more. Describe how either a lower-price position or a premium position would change the offer, customer expectations, and company behavior. A reported successful past increase does not determine the next price, and the competitor comparison is not a verified market benchmark. [E16 evidence and uncertainty](https://smartbearlive.transistor.fm/16/transcript#t=1h2m32s); [Deliberate access](https://smartbearlive.transistor.fm/16/transcript#t=1h6m8s); [Viable alternatives](https://smartbearlive.transistor.fm/16/transcript#t=1h8m40s).
+
 ## Source notes
 
 - [Pricing determines your business model](../../processed/pricing-determines-your-business-model.md)

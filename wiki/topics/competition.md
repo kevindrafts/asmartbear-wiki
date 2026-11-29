@@ -6,6 +6,8 @@ The relevant comparison is therefore customer-specific. Being weaker overall can
 
 **Editorial application:** Identify the alternative customers actually use, including doing nothing. Explain why your chosen advantage is valuable and why the rival would struggle to follow. Limit speculation about private competitor plans, and do not copy a feature merely because another company displays it. [The second-guessing trap](https://longform.asmartbear.com/rock-paper-scissors/); [Features and unknown effects](https://longform.asmartbear.com/unmeasurable-metrics/).
 
+[ZenMaid](../../processed/smart-bear-live-e16.md) turns competitive losses into a test of the company's own promise. Cohen proposes a focused investigation of why suitable customers leave or choose Jobber; Abbott warns against letting the rival define the strategy. They acknowledge that the competitor has strengths worth understanding. **Editorial connection:** Learn which customer needs or buying obstacles explain the loss before deciding what to build or communicate. A competitor's feature list alone is insufficient evidence. [E16 investigation](https://smartbearlive.transistor.fm/16/transcript#t=29m1s); [Customer-led changes](https://smartbearlive.transistor.fm/16/transcript#t=30m50s); [Abbott's boundary](https://smartbearlive.transistor.fm/16/transcript#t=42m53s).
+
 ## Source notes
 
 - [How startups beat incumbents](../../processed/startup-beats-incumbent.md)

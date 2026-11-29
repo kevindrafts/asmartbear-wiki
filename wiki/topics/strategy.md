@@ -12,6 +12,8 @@ In [Ymir](../../processed/smart-bear-live-e06.md), Cohen and Bryce Adams examine
 
 [Userlist](../../processed/smart-bear-live-e11.md) shows another possible mismatch: the product and positioning can evolve while acquisition still reaches an earlier audience. Cohen proposes realigning how the company finds and serves advanced marketers; Portman also identifies reporting that needs improvement. **Editorial connection:** Review the whole business after a change in audience rather than assuming a new headline or feature set completes the transition. [E11 remaining product work](https://smartbearlive.transistor.fm/11/transcript#t=55m14s); [Business alignment](https://smartbearlive.transistor.fm/11/transcript#t=57m33s).
 
+In [ZenMaid](../../processed/smart-bear-live-e16.md), Cohen uses his simplified three-horizon framework to distinguish current operations, improvements to the business, and more substantial changes. Abbott adds a timing dimension; Cohen then separates planning from strategic possibilities and explicit exclusions. **Editorial connection:** Allocate attention without starving the existing business, and make clear which ideas are commitments. The example allocations are illustrative, and a useful framework facilitates the team's thinking rather than dictates it. [E16 horizons](https://smartbearlive.transistor.fm/16/transcript#t=49m33s); [Protect operations](https://smartbearlive.transistor.fm/16/transcript#t=50m35s); [Timing](https://smartbearlive.transistor.fm/16/transcript#t=55m27s); [Commitment and exclusion](https://smartbearlive.transistor.fm/16/transcript#t=58m54s).
+
 ## Source notes
 
 - [What makes a strategy great](../../processed/great-strategy.md)
