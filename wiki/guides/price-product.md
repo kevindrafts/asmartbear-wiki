@@ -18,6 +18,8 @@
 
 **Editorial exercise:** In [ZenMaid](../../processed/smart-bear-live-e16.md), distinguish deliberately accessible value from reluctance to charge more. Describe how either a lower-price position or a premium position would change the offer, customer expectations, and company behavior. A reported successful past increase does not determine the next price, and the competitor comparison is not a verified market benchmark. [E16 evidence and uncertainty](https://smartbearlive.transistor.fm/16/transcript#t=1h2m32s); [Deliberate access](https://smartbearlive.transistor.fm/16/transcript#t=1h6m8s); [Viable alternatives](https://smartbearlive.transistor.fm/16/transcript#t=1h8m40s).
 
+**Editorial exercise:** In [Content Snare](../../processed/smart-bear-live-e17.md), compare an infrequent substantial adjustment with a clearly announced recurring policy. Draft the explanation and transition for current customers, including unusually deep legacy discounts, before selecting a number. Cohen recognizes arguments on both sides; Cristello’s staged transition is an example, not a required schedule. [E17 alternatives](https://smartbearlive.transistor.fm/17/transcript#t=48m16s); [Trade-offs](https://smartbearlive.transistor.fm/17/transcript#t=49m4s); [Transition example](https://smartbearlive.transistor.fm/17/transcript#t=50m9s).
+
 ## Source notes
 
 - [Pricing determines your business model](../../processed/pricing-determines-your-business-model.md)

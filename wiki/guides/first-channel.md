@@ -10,6 +10,10 @@
 
 **Leave with:** A customer–channel hypothesis, a concrete message, a budget or time limit, a success criterion, and a review date. A channel that works today can change. Once there is something worth protecting, examine dependence on its platform and develop a feasible fallback. [Dependency review](https://longform.asmartbear.com/marketing-platform-independence/).
 
+## Worked conversation: testing an event in a new market
+
+**Editorial exercise:** Use [Content Snare](../../processed/smart-bear-live-e17.md) to prepare an event plan with an affordable acquisition-cost range, a review date, and explicit stopping criteria. Add questions about buyers’ current tools and trusted information sources; list opportunities for customer stories or recruiting separately from expected sales. Check whether the offer itself differs from the one that worked at home. Cohen proposes the trip agenda and Cristello adds the stopping rule; neither proves the new market will respond. [E17 offer difference](https://smartbearlive.transistor.fm/17/transcript#t=19m47s); [Stopping rule](https://smartbearlive.transistor.fm/17/transcript#t=26m52s); [Agenda](https://smartbearlive.transistor.fm/17/transcript#t=33m16s).
+
 ## Source notes
 
 - [How to select your first marketing channel](../../processed/first-marketing-channel.md)

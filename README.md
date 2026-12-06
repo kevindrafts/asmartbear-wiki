@@ -4,7 +4,7 @@ An independent, source-linked reading companion to Jason Cohen's company-buildin
 
 **Website:** https://kevindrafts.github.io/asmartbear-wiki/
 
-243 reviewed notes: 227 articles and mailbags plus sixteen podcast conversations, with 43 topics, 10 decision guides, and five reading paths. Every included source was read in full; originals remain linked, not republished. The collection, checked November 29, 2026, includes 14 mailbags and two essays discovered beyond the sitemap. The [essay update log](reports/recent-update.md) records the October 17 additions and October 25 refreshes to delegation and target-market notes. The [podcast update](reports/podcast-update.md) covers all sixteen listed episodes, including E16 with Mark Abbott and ZenMaid, added November 29. See [coverage](reports/coverage.md), [build status](reports/build-status.md), and [completion](reports/completion.md).
+244 reviewed notes: 227 articles and mailbags plus seventeen podcast conversations, with 43 topics, 10 decision guides, and five reading paths. Every included source was read in full; originals remain linked, not republished. The collection, checked December 6, 2026, includes 14 mailbags and two essays discovered beyond the sitemap. The [essay update log](reports/recent-update.md) records the October 17 additions and October 25 refreshes to delegation and target-market notes. The [podcast update](reports/podcast-update.md) covers all seventeen listed episodes, including E17 with David Cristello and Content Snare, added December 6. See [coverage](reports/coverage.md), [build status](reports/build-status.md), and [completion](reports/completion.md).
 
 ## Build and check
 

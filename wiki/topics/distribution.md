@@ -18,6 +18,8 @@ The [Post Bridge conversation](../../processed/smart-bear-live-e12.md) preserves
 
 In [AttractWell](../../processed/smart-bear-live-e15.md), Cohen warns that customers arriving through current ads are a selected sample, not a census of the market. He proposes investigating where established practitioners gather while retaining useful advertising. **Editorial connection:** Compare improving conversion within an existing audience with reaching a different audience, and give each proposed route a relevant landing page. The discussion identifies experiments, not a proven new channel. [E15 selection bias](https://smartbearlive.transistor.fm/15/transcript#t=11m28s); [Beyond existing ads](https://smartbearlive.transistor.fm/15/transcript#t=12m4s); [Specific landing pages](https://smartbearlive.transistor.fm/15/transcript#t=1h0m12s).
 
+In [Content Snare](../../processed/smart-bear-live-e17.md), Cohen asks for acceptable acquisition costs before judging a conference or local hire; Cristello adds success criteria and a stopping rule. Their proposed US visit combines sales, audience research, recruitment, and customer stories. **Editorial connection:** Give a costly event explicit learning objectives alongside sales goals, and distinguish testing a known offer from substituting a new one. Australian results do not establish US repeatability. [E17 economics](https://smartbearlive.transistor.fm/17/transcript#t=16m49s); [Stopping rule](https://smartbearlive.transistor.fm/17/transcript#t=26m52s); [Visit agenda](https://smartbearlive.transistor.fm/17/transcript#t=33m16s).
+
 ## Source notes
 
 - [If you build it, they won’t come, unless…](../../processed/startup-marketing-ideas.md)
