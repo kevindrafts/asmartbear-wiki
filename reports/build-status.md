@@ -1,6 +1,6 @@
 # Build status
 
-Updated December 6, 2026. The weekly update adds [E17 with David Cristello and Content Snare](podcast-update.md), bringing coverage to 244 reviewed sources: 227 articles/mailbags and seventeen episodes. Four topics and two guides receive changes. The complete 23,497-word transcript was read; all sixteen earlier transcript bodies match their reviewed hashes. Blog discovery found no new articles or changed timestamps; article bodies were not refetched. All 25 tests pass (22 Python and three JavaScript). The strict site build and complete-corpus, citation, link, and source-cache audits pass with 244 notes and zero errors. All 156 unique transcript anchors match current cached official HTML, including seventeen for E17. Staged/history review and publication verification are pending.
+Updated December 6, 2026. The weekly update adds [E17 with David Cristello and Content Snare](podcast-update.md), bringing coverage to 244 reviewed sources: 227 articles/mailbags and seventeen episodes. Four topics and two guides receive changes. The complete 23,497-word transcript was read; all sixteen earlier transcript bodies match their reviewed hashes. Blog discovery found no new articles or changed timestamps; article bodies were not refetched. All 25 tests pass (22 Python and three JavaScript). The strict site build and complete-corpus, citation, link, and source-cache audits pass with 244 notes and zero errors. All 156 unique transcript anchors match current cached official HTML, including seventeen for E17. Staged/history review found zero issues. Content commit `c87c4b4` is deployed; all 322 live HTTP checks passed, with every content page present in search. E17 layout, source details, backlinks, and search were also checked in the browser.
 
 | Phase | State |
 |---|---|
@@ -13,7 +13,7 @@ Updated December 6, 2026. The weekly update adds [E17 with David Cristello and C
 | Cross-article synthesis | Complete; 43 topics, 10 decision guides, five reading paths |
 | Static site and search | Complete; MkDocs, responsive navigation, source dates, backlinks |
 | Coverage, citations, links, source overlap | Complete; 244 reviewed notes, zero errors; 156 transcript anchors verified |
-| Pages publishing and deployed-site checks | Pending December 6 publication and deployed-site checks |
+| Pages publishing and deployed-site checks | Complete; content commit `c87c4b4`, 322 HTTP checks; browser layout, source details, backlinks, and search verified |
 
 Public site: [A Smart Bear — Unofficial Field Notes](https://kevindrafts.github.io/asmartbear-wiki/). Exact commands, counts, failures, tests, and deployment evidence are in the [completion report](completion.md).
 
