@@ -44,6 +44,24 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(data['images'][0]['alt'], 'Cost rises as volume falls')
         self.assertEqual(data['headings'][1]['id'], 'cost')
 
+    def test_koan_collection_preserves_lines_and_tail(self):
+        html = '''<nav>Outside navigation</nav><div class="koans">
+        <div class="koans-title"><h1>Display heading</h1><p class="subtitle">Collection title</p></div>
+        <section class="koan" id="1"><h2>1</h2><div class="stanza">
+        <div class="line"><span><span>C</span>areful <em>reading</em>.</span></div>
+        <div class="line">Another <a href="/related/">line</a>.</div></div></section>
+        <section class="koan" id="2"><h2>2</h2><div class="line">Final qualification.</div></section>
+        </div><footer>Outside footer</footer>'''
+        data = extract(html, BASE + 'koans/')
+        self.assertEqual(data['title'], 'Collection title')
+        self.assertIn('Careful reading.\n', data['body'])
+        self.assertIn('Final qualification.', data['body'])
+        self.assertNotIn('Outside', data['body'])
+        self.assertEqual(data['headings'][-1]['id'], '2')
+        self.assertIn(BASE + 'related/', data['links'])
+        with self.assertRaises(ValueError):
+            extract('<div class="koans"><h1>Empty shell</h1></div>', BASE + 'koans/')
+
     def test_missing_body_is_failure(self):
         with self.assertRaises(ValueError):
             extract('<html><nav>No article</nav></html>', BASE + 'broken/')

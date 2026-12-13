@@ -6,6 +6,8 @@ Learning need not wait for a large product. A short project can test a clear pit
 
 **Editorial application:** Select the assumption whose failure would most change the venture, define what observation would challenge it, and build the least costly credible test. Preserve room to discover a better direction without assuming every poor initial idea will become a successful pivot. [Learning through an imperfect start](https://longform.asmartbear.com/your-idea-sucks-do-it-anyway/).
 
+[Koans for founders](../../processed/koans.md) uses compliments without purchases and surveys excluding departed customers to expose weak evidence. **Editorial connection:** Ask which behavior the evidence demonstrates and which people are missing before treating enthusiasm as demand. E18 adds a concrete distinction: Meakings clarifies that internal Senja prototypes had not actually been tested with customers. [Koan 7](https://longform.asmartbear.com/koans/#7); [Koan 125](https://longform.asmartbear.com/koans/#125); [E18 prototype clarification](https://smartbearlive.transistor.fm/18/transcript#t=51m17s).
+
 ## Source notes
 
 - [“I scratched my own itch” isn’t good enough](../../processed/scratched-my-own-itch.md)

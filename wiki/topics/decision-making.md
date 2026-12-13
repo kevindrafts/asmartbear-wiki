@@ -6,6 +6,8 @@ For consequential choices, clarify the outcome before combining scores. A weakne
 
 **Editorial application:** State the decision, criteria, feasible alternatives, accepted downside, and what new evidence would change the choice. Do not confuse willingness to revise with changing every time someone offers an opinion; the evidence behind the existing decision matters. [Proportionate scrutiny](https://longform.asmartbear.com/strong-opinions-weakly-held/).
 
+In [Koans for founders](../../processed/koans.md), Cohen questions decisions framed with only one acceptable option and contrasts the benefits of openness and focus. The [exit-strategy essay](../../processed/exit-strategy.md) similarly distinguishes preparing for several futures from avoiding a decision indefinitely. **Editorial connection:** State whether the present need is to preserve alternatives or commit, then describe what would change that choice. These prompts do not supply a universal decision rule. [Koan 39](https://longform.asmartbear.com/koans/#39); [Koan 66](https://longform.asmartbear.com/koans/#66); [Exit commitment](https://longform.asmartbear.com/exit-strategy/#when-actually-build-sell).
+
 ## Source notes
 
 - [When should a decision be fast, or slow?](../../processed/decisions-fast-slow.md)

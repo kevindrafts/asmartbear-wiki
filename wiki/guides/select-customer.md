@@ -22,6 +22,8 @@ For the author's guided process, use the [official customer-profile workshop](ht
 
 **Editorial exercise:** Use [AttractWell](../../processed/smart-bear-live-e15.md) to distinguish a new audience label from readiness to get value. Identify what customers must already possess, such as relevant expertise or demand from an engaged community, and what the product can actually supply. Then check whether your existing acquisition channel excludes the people you hope to understand. Treat the episode's audience sizes as examples, not cutoffs. [E15 readiness](https://smartbearlive.transistor.fm/15/transcript#t=22m3s); [Product fit](https://smartbearlive.transistor.fm/15/transcript#t=25m31s); [Sampling limits](https://smartbearlive.transistor.fm/15/transcript#t=11m28s).
 
+**Editorial exercise:** Pair [Koans for founders](../../processed/koans.md) with [Senja](../../processed/smart-bear-live-e18.md). List who is absent from your evidence—canceled accounts, competitor buyers, or people outside the current audience—then distinguish the person using a proposed feature from its champion and payer. Existing enthusiastic customers can start the investigation without settling the market choice. [Koan 125](https://longform.asmartbear.com/koans/#125); [E18 buyer and champion](https://smartbearlive.transistor.fm/18/transcript#t=1h9m37s); [Customer-marketer signal](https://smartbearlive.transistor.fm/18/transcript#t=1h11m20s).
+
 ## Source notes
 
 - [Your target market isn’t demographic](../../processed/target-market.md)

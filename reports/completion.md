@@ -190,3 +190,12 @@ Added E17 (Content Snare with David Cristello), published December 6, after comp
 All 25 tests pass (22 Python and three JavaScript). The strict site build and complete-corpus, citation, link, and source-cache audits pass with 244 notes and zero errors. All 156 unique transcript anchors match current cached official HTML, including seventeen for E17. Staged/history review reported zero findings. Content commit `c87c4b4` was pushed to `main` and published by [deployment 47631490357](https://github.com/kevindrafts/asmartbear-wiki/actions/runs/47631490357), which independently passed tests, validation, and the strict build. The deployed-site audit passed **322 HTTP checks: 317 content pages plus five assets**, with every content page present in search and zero errors. Browser inspection verified E17’s readable desktop layout, source date, participant attribution, primary-source link, related topics, and backlinks. Searching for Content Snare returned E17 and the related pages. The final evidence refresh uses the same validated publishing workflow.
 
 The first validation caught a title-apostrophe mismatch between note metadata and the official catalog title. The metadata was corrected and the complete audit rerun successfully.
+
+
+## December 13 weekly update
+
+Added two fully read articles—exit strategy (2,839 words) and all 131 founder koans (4,513 words)—plus E18 with Senja (20,042 words). Six topics and three guides receive additions. Coverage is 247 reviewed sources: 229 articles/mailbags and eighteen episodes. All seventeen earlier transcripts are unchanged. The current sitemap has 217 entries; twelve formerly listed mailbags remain in the reviewed collection. Existing article bodies were not refetched. See [article updates](recent-update.md) and [podcast updates](podcast-update.md) for sources, qualifications, and reading evidence.
+
+Added tested support for the distinct koan page structure after the standard extractor correctly rejected it. The synthetic regression test was observed failing before implementation; no source payload entered fixtures or the repository.
+
+All 26 tests pass (23 Python and three JavaScript). The strict site build and complete-corpus, citation, link, and source-cache audits pass with 247 notes and zero errors. All 172 unique transcript anchors and fifteen anchors in the new blog notes match cached official HTML. Staged/history review and publication verification are pending.

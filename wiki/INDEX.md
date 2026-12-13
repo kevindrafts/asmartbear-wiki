@@ -2,15 +2,13 @@
 
 An unofficial reading companion to **Jason Cohen’s A Smart Bear**: concise original notes, connected ideas, and practical questions. Read the linked originals for the full argument, examples, and diagrams. This project is independent and is not endorsed by Cohen.
 
-**244 sources read and reviewed · 43 topics · 10 decision guides · 5 reading paths**
+**247 sources read and reviewed · 43 topics · 10 decision guides · 5 reading paths**
 
-227 articles and mailbags, plus seventeen Smart Bear Live conversations.
+229 articles and mailbags, plus eighteen Smart Bear Live conversations.
 
-Latest discovery check: December 6, 2026. [Podcast update](reports/podcast-update.md): E17 examines Content Snare’s US expansion, pricing policy, and client-service mission. Blog discovery found no new articles or changed source timestamps; the [article update log](reports/recent-update.md) records prior refreshes.
+Latest discovery check: December 13, 2026. New notes on [exit strategy](processed/exit-strategy.md), [Koans for founders](processed/koans.md), and [Senja’s growth plateau](processed/smart-bear-live-e18.md). The [article update log](reports/recent-update.md) records two additions and the changed sitemap; the [podcast update](reports/podcast-update.md) records E18 and unchanged earlier transcripts.
 
-New: [“You didn’t do it right”](processed/you-didnt-do-it-right.md) — testing whether a management framework fits your team.
-
-Also new: [Smart Bear Live](wiki/podcasts.md) — all seventeen listed episodes, covering interviews, customer focus, growth, strategy, sales, and founder purpose, with links into the official transcripts.
+Also new: [Smart Bear Live](wiki/podcasts.md) — all eighteen listed episodes, covering interviews, customer focus, growth, strategy, sales, and founder purpose, with links into the official transcripts.
 
 ## Start with a decision
 

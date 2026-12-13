@@ -1,6 +1,6 @@
 # Smart Bear Live: conversations in practice
 
-All seventeen conversations listed by the official show on December 6, 2026, read in full and distilled into original notes. These show ideas being questioned and revised with founders; they are not follow-up evidence that the proposed changes worked. The [official show](https://smartbearlive.transistor.fm/) provides the audio and complete transcripts.
+All eighteen conversations listed by the official show on December 13, 2026, read in full and distilled into original notes. These show ideas being questioned and revised with founders; they are not follow-up evidence that the proposed changes worked. The [official show](https://smartbearlive.transistor.fm/) provides the audio and complete transcripts.
 
 | Start with | Conversation | Primary source |
 |---|---|---|
@@ -21,6 +21,7 @@ All seventeen conversations listed by the official show on December 6, 2026, rea
 | Testing customer readiness and matching the message to the buyer | [E15: AttractWell, with Sam Horn and Greg Kilwein](../processed/smart-bear-live-e15.md) · November 22 | [Transcript](https://smartbearlive.transistor.fm/15/transcript) |
 | Investigating competitive losses while preserving a coherent business | [E16: ZenMaid, with Mark Abbott and Amar Ghose](../processed/smart-bear-live-e16.md) · November 29 | [Transcript](https://smartbearlive.transistor.fm/16/transcript) |
 | Testing a new market and connecting product scope to a customer mission | [E17: Content Snare, with David Cristello and James Rose](../processed/smart-bear-live-e17.md) · December 6 | [Transcript](https://smartbearlive.transistor.fm/17/transcript) |
+| Testing continuing value and funding an adjacent offer | [E18: Senja, with Esben Friis-Jensen and Olly Meakings](../processed/smart-bear-live-e18.md) · December 13 | [Transcript](https://smartbearlive.transistor.fm/18/transcript) |
 
 Jason Cohen hosts every conversation. Publication dates above are the official episode-page dates, all in 2026.
 
@@ -50,8 +51,10 @@ E16 connects [ZenMaid](../processed/smart-bear-live-e16.md) to [competition](top
 
 E17 connects [Content Snare](../processed/smart-bear-live-e17.md) to [distribution](topics/distribution.md), [strategy](topics/strategy.md), and [positioning](topics/positioning.md). **Editorial reading suggestion:** Compare its proposed client-service mission with E16’s insistence on testing the company’s own promise. Both use a customer outcome to guide investigation and choices; neither supplies subsequent results. [E17 mission](https://smartbearlive.transistor.fm/17/transcript#t=1h29m26s); [E16 correction](https://smartbearlive.transistor.fm/16/transcript#t=42m53s).
 
+E18 connects [Senja](../processed/smart-bear-live-e18.md) to [retention](topics/retention.md) and [strategy](topics/strategy.md). **Editorial reading suggestion:** Compare its completed-campaign problem with E03’s questions about a recurring customer need, then use E16’s operations/exploration distinction to plan investigation. These episodes propose different paths without reporting subsequent results. [E18 completed campaigns](https://smartbearlive.transistor.fm/18/transcript#t=3m2s); [E03 recurring need](https://smartbearlive.transistor.fm/3/transcript#t=13m43s); [E16 horizons](https://smartbearlive.transistor.fm/16/transcript#t=49m33s).
+
 ## Reading limits
 
 These are multi-speaker conversations. Notes attribute guests' contributions separately and retain consequential disagreements. The official transcripts have not been checked against the audio; E05 in particular has inconsistent timestamp ordering and some speaker labels. Business figures are participant reports, and suggested tactics or prices are not demonstrated outcomes. Follow the source when exact wording matters.
 
-All seventeen official transcripts located on December 6, 2026 have now been fully read and reviewed. E01 and E04 include printed times beyond the episode pages’ listed audio durations; E04 has no clickable time anchors, so its citations give text timestamps alongside full-transcript links. These are transcript references, not verified audio seek points. See the [update report](../reports/podcast-update.md) and [source catalog](../processed/index.md).
+All eighteen official transcripts located on December 13, 2026 have now been fully read and reviewed. E01 and E04 include printed times beyond the episode pages’ listed audio durations; E04 has no clickable time anchors, so its citations give text timestamps alongside full-transcript links. These are transcript references, not verified audio seek points. See the [update report](../reports/podcast-update.md) and [source catalog](../processed/index.md).

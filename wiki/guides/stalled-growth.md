@@ -28,6 +28,8 @@
 
 **Editorial exercise:** In [AttractWell](../../processed/smart-bear-live-e15.md), separate improving the message for existing visitors from reaching a different group. For each candidate group, connect its hesitation to credible customer evidence and the capabilities that make the outcome possible. Keep features prominent when informed buyers need to compare alternatives; a change to outcome-led copy is not a universal cure for a plateau. [E15 channel expansion](https://smartbearlive.transistor.fm/15/transcript#t=12m4s); [Buyer's knowledge](https://smartbearlive.transistor.fm/15/transcript#t=50m35s); [Unproven experiments](https://smartbearlive.transistor.fm/15/transcript#t=1h2m39s).
 
+**Editorial exercise:** Use [Senja](../../processed/smart-bear-live-e18.md) to ask whether customers stop because the task is finished, and whether remaining accounts can expand. For an adjacent offer, identify a relevant existing customer, a real customer-facing test, and time and money reserved for exploration alongside operations. Cohen’s suggested horizon permits stopping early and learning immediately; prices and growth projections remain hypotheses. [Completed task](https://smartbearlive.transistor.fm/18/transcript#t=3m2s); [Revenue expansion](https://smartbearlive.transistor.fm/18/transcript#t=19m26s); [Prototype correction](https://smartbearlive.transistor.fm/18/transcript#t=51m17s); [Revisable plan](https://smartbearlive.transistor.fm/18/transcript#t=56m19s).
+
 ## Source notes
 
 - [Who’s lying?](../../processed/whos-lying.md)

@@ -14,6 +14,8 @@ The [Userlist discussion](../../processed/smart-bear-live-e11.md) distinguishes 
 
 [Post Bridge](../../processed/smart-bear-live-e12.md) adds a behavior-based split: among roughly 1,000 cancellations, some customers never posted, some faded, and others were active when they left. Cohen proposes different investigations for each group and warns against treating every departure as an onboarding failure. **Editorial connection:** Activity can identify whom to interview without revealing why they left; successful usage alone does not guarantee retention. [E12 cancellation sample](https://smartbearlive.transistor.fm/12/transcript#t=20m32s); [Active-user research](https://smartbearlive.transistor.fm/12/transcript#t=22m0s).
 
+In [Senja](../../processed/smart-bear-live-e18.md), Meakings reports that successful testimonial campaigns can end the customer’s need to subscribe. Cohen challenges comparisons with other high-churn businesses unless their continuing acquisition and expansion revenue also resemble Senja’s. **Editorial connection:** Distinguish a completed temporary job from failed delivery, then ask whether a recurring offer has a recurring task. The hosts’ broader market diagnosis and competitor figures are unverified; the proposed sales-enablement direction is not a proven retention fix. [E18 completed job](https://smartbearlive.transistor.fm/18/transcript#t=3m2s); [Expansion qualification](https://smartbearlive.transistor.fm/18/transcript#t=19m26s).
+
 ## Source notes
 
 - [The roadmap to Product/Market Fit (PMF)… maybe](../../processed/product-market-fit-formula.md)

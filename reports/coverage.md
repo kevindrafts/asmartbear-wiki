@@ -1,26 +1,26 @@
 # Coverage and source boundary
 
-Discovery checked: 2026-12-06. Original capture: 2026-09-30, with one addition and two source refreshes on October 17; see [recent update](recent-update.md). The December 6 homepage, RSS, and sitemap check found no new articles or changed source timestamps. Article bodies were not fetched again in this batch, so unannounced body-only revisions are outside this check. The October 25 batch reread two revised articles in full. This is a complete reading companion to the discovered longform corpus, not a career-wide archive.
+Discovery checked: 2026-12-13. Original capture: 2026-09-30, with one addition and two source refreshes on October 17; see [recent update](recent-update.md). The December 13 homepage, RSS, and sitemap check adds the exit-strategy essay and Koans for founders, both read in full. No changed timestamps were found for previously cataloged entries still in the sitemap. Existing article bodies were not refetched, so unannounced body-only revisions are outside this check. Twelve reviewed mailbags are absent from the current sitemap; their prior notes are retained. The October 25 batch reread two revised articles in full. This is a complete reading companion to the discovered longform corpus, not a career-wide archive.
 
-**227 included sources; 227 read in full; 227 reviewed notes.** 344,815 extracted source words were read externally. No included fetch failures or pending reviews.
+**229 included sources; 229 read in full; 229 reviewed notes.** 352,167 extracted source words were read externally. No included fetch failures or pending reviews.
 
 Discovery combined sitemap, homepage, RSS, and recursive internal article links. Canonical URLs were reconciled; the included set has no canonical duplicates.
 
 | Discovery route | URLs in ledger | Included articles |
 |---|---:|---:|
-| sitemap | 227 | 225 |
-| homepage | 218 | 213 |
-| rss | 167 | 167 |
+| sitemap | 229 | 227 |
+| homepage | 219 | 214 |
+| rss | 168 | 168 |
 
-Routes overlap. Internal links added [What to do when growth tapers off](https://longform.asmartbear.com/growth-asymptote/), [Replacing the “SWOT” with The Landscape](https://longform.asmartbear.com/swot/). The checked sitemap has 227 URLs, including biography and subscription pages; its 225 article URLs plus these two essays yield 227 included articles.
+Routes overlap and record historical discovery, not current sitemap membership. Internal links added [What to do when growth tapers off](https://longform.asmartbear.com/growth-asymptote/), [Replacing the “SWOT” with The Landscape](https://longform.asmartbear.com/swot/). The current sitemap has 217 URLs, including biography and subscription pages: 215 included sources are present. Twelve previously reviewed mailbags and the two originally off-sitemap essays account for the other fourteen included sources, for 229 total.
 
-The included set contains 213 essays and 14 mailbags. 14 sources are absent from homepage discovery, all mailbags. This corrects the initial estimate of 12 hidden mailbags.
+The included set contains 215 essays and 14 mailbags. 15 sources were not discovered via the homepage: 12 mailbags and 3 article/collection. Discovery routes are historical. The original fourteen-mailbag count corrected the initial estimate of twelve.
 
 ## Classification
 
 | Class | Count |
 |---|---:|
-| article | 213 |
+| article | 215 |
 | asset | 6 |
 | biography | 1 |
 | external-asset | 5 |
@@ -89,13 +89,13 @@ Every discovered in-scope-domain URL has an included or exclusion record. Extern
 
 ## Podcast coverage
 
-The official Smart Bear Live episode list and transcript links were checked December 6, 2026: seventeen transcripts were located. 17 episodes were read in full and reviewed, totaling 383,932 extracted words including speaker labels and timestamps. The December 6 check adds E17; the sixteen earlier transcript bodies match their reviewed hashes. All seventeen listed transcripts have complete reviews. This is coverage of the discovered 2026 show, not a claim to every historical podcast appearance. See [the podcast index](../wiki/podcasts.md) and [update report](podcast-update.md).
+The official Smart Bear Live episode list and transcript links were checked December 13, 2026: eighteen transcripts were located. 18 episodes were read in full and reviewed, totaling 403,974 extracted words including speaker labels and timestamps. The December 13 check adds E18; the seventeen earlier transcript bodies match their reviewed hashes. All eighteen listed transcripts have complete reviews. This is coverage of the discovered 2026 show, not a claim to every historical podcast appearance. See [the podcast index](../wiki/podcasts.md) and [update report](podcast-update.md).
 
 The podcast catalog and external review ledger are separate from blog discovery. Transcript wording, timestamps, and speaker labels have not been checked against audio. Notes preserve guest attribution, conditional advice, and known transcript inconsistencies. E01 and E04 have text timestamps beyond the listed audio durations; E04 has no clickable time anchors.
 
 ## Editorial coverage
 
-244 concise source-linked notes (227 articles and mailbags, 17 podcast episodes), 43 topic pages, 10 practical decision guides, and five stage-based reading paths. The [source catalog](../processed/index.md) reaches every note. Every note connects to at least one substantive topic, and synthesis pages cite multiple primary sources.
+247 concise source-linked notes (229 articles and mailbags, 18 podcast episodes), 43 topic pages, 10 practical decision guides, and five stage-based reading paths. The [source catalog](../processed/index.md) reaches every note. Every note connects to at least one substantive topic, and synthesis pages cite multiple primary sources.
 
 All included article bodies, footnotes, extracted table cells, image alt text, and captions were read. Diagram meaning is described in original prose where relevant; diagrams themselves are not copied. This is not a claim that every decorative image was visually inspected. Explicit source discrepancies and technical qualifications are retained in the relevant notes (including color wheels, A/B statistics, forecasting, and revenue models).
 

@@ -76,9 +76,17 @@ def validate_dates(*dates):
 def extract(html, url):
     soup = BeautifulSoup(html, 'html.parser')
     article = soup.select_one('article')
+    collection = False
     if not article:
-        raise ValueError('missing article element')
-    title = article.select_one('h1') or soup.select_one('h1')
+        article = soup.select_one('div.koans')
+        if not article or not article.select('section.koan .line'):
+            raise ValueError('missing article element')
+        collection = True
+        for section in article.select('section.koan[id]'):
+            heading = section.select_one('h2')
+            if heading:
+                heading['id'] = section['id']
+    title = (article.select_one('.koans-title .subtitle') if collection else None) or article.select_one('h1') or soup.select_one('h1')
     canonical = soup.select_one('link[rel="canonical"]')
     body = article.select_one('.e-content') or article
     for node in body.select('script,style,nav,.print-end-of-content,.sr-only,.newsletter-signup,picture-disabled,img[aria-hidden="true"]'):
@@ -96,10 +104,19 @@ def extract(html, url):
                for row in table.select('tr')] for table in body.select('table')]
     headings = [{'text': h.get_text(' ', strip=True), 'id': h.get('id')} for h in article.select('h1,h2,h3,h4')]
     links = sorted({normalize(a['href'], url) for a in body.select('a[href]') if normalize(a['href'], url)})
+    if collection:
+        # Normalize decorative spans after collecting links and other metadata.
+        for line in body.select('.line'):
+            line_text = line.get_text('', strip=False)
+            line.clear()
+            line.append(line_text)
     # Preserve block boundaries and all inline text; never length-limit a body.
     for br in body.select('br'):
         br.replace_with('\n')
-    for block in body.select('p,h1,h2,h3,h4,li,blockquote,tr,figcaption,div.footnotes'):
+    blocks = 'p,h1,h2,h3,h4,li,blockquote,tr,figcaption,div.footnotes'
+    if collection:
+        blocks += ',div.line,div.stanza'
+    for block in body.select(blocks):
         block.insert_before('\n')
         block.insert_after('\n')
     text = re.sub(r'[ \t]+', ' ', body.get_text(' ', strip=False))
