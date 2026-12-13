@@ -1,6 +1,6 @@
 # Build status
 
-Updated December 13, 2026. Added [two blog sources](recent-update.md) and [E18 with Senja](podcast-update.md) after full reading: 247 reviewed sources, comprising 229 articles/mailbags and eighteen episodes. Six topics and three guides receive additions. All seventeen earlier transcript bodies match their reviewed hashes. The sitemap now has 217 entries; twelve previously listed mailbags remain in the collection. Existing article bodies were not refetched. Tested extraction support now handles the koan collection’s distinct layout. All 26 tests pass (23 Python and three JavaScript). The strict site build and complete-corpus, citation, link, and source-cache audits pass with 247 notes and zero errors. All 172 unique transcript anchors and fifteen anchors in the new blog notes match cached official HTML. Staged/history review and publication verification are pending.
+Updated December 13, 2026. Added [two blog sources](recent-update.md) and [E18 with Senja](podcast-update.md) after full reading: 247 reviewed sources, comprising 229 articles/mailbags and eighteen episodes. Six topics and three guides receive additions. All seventeen earlier transcript bodies match their reviewed hashes. The sitemap now has 217 entries; twelve previously listed mailbags remain in the collection. Existing article bodies were not refetched. Tested extraction support now handles the koan collection’s distinct layout. All 26 tests pass (23 Python and three JavaScript). The strict site build and complete-corpus, citation, link, and source-cache audits pass with 247 notes and zero errors. All 172 unique transcript anchors and fifteen anchors in the new blog notes match cached official HTML. Staged/history review found zero issues. Content commit `85f6e0a` is deployed; all 325 live HTTP checks passed and all 320 content pages are present in search. Browser inspection verified all three new notes, homepage navigation, source details, backlinks, and Senja search results.
 
 | Phase | State |
 |---|---|
@@ -13,7 +13,7 @@ Updated December 13, 2026. Added [two blog sources](recent-update.md) and [E18 w
 | Cross-article synthesis | Complete; 43 topics, 10 decision guides, five reading paths |
 | Static site and search | Complete; MkDocs, responsive navigation, source dates, backlinks |
 | Coverage, citations, links, source overlap | Complete; 247 reviewed notes, zero errors; 172 transcript and fifteen new article anchors verified |
-| Pages publishing and deployed-site checks | Pending December 13 publication and deployed-site checks |
+| Pages publishing and deployed-site checks | Complete; content commit `85f6e0a`, 325 HTTP checks; browser layouts, source details, backlinks, navigation, and search verified |
 
 Public site: [A Smart Bear — Unofficial Field Notes](https://kevindrafts.github.io/asmartbear-wiki/). Exact commands, counts, failures, tests, and deployment evidence are in the [completion report](completion.md).
 
